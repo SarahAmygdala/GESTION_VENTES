@@ -11,7 +11,28 @@
 
 **[🚀 Voir la Démo Live](https://mi-varotra.onrender.com)** · Connexion : bouton **"Accès Démo"**
 
+<br>
+
+<img src="docs/screenshots/dashboard.png" alt="Tableau de bord Mi Varotra" width="100%">
+
 </div>
+
+---
+
+## 📸 Aperçu
+
+| Caisse (POS) | Gestion des produits |
+|:---:|:---:|
+| <img src="docs/screenshots/caisse.png" alt="Caisse POS avec panier et remise"> | <img src="docs/screenshots/produit.png" alt="Liste des produits"> |
+| **Historique des ventes** | **Catégories** |
+| <img src="docs/screenshots/histo.png" alt="Historique des ventes avec filtres et export Excel"> | <img src="docs/screenshots/categorie.png" alt="Gestion des catégories"> |
+
+<details>
+<summary>Page de connexion</summary>
+
+<img src="docs/screenshots/login.png" alt="Page de connexion avec bouton Accès Démo">
+
+</details>
 
 ---
 
