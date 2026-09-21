@@ -50,7 +50,7 @@ RUN ln -sf /etc/nginx/sites-available/default /etc/nginx/sites-enabled/default
 RUN mkdir -p storage/app/public && php artisan storage:link
 RUN chown -R www-data:www-data /var/www/storage /var/www/bootstrap/cache
 
-# Expose port and start nginx and php-fpm
+# Expose port, prepare the database, then start nginx and php-fpm
 EXPOSE 80
 
-CMD service nginx start && php-fpm
+CMD php artisan migrate --force && php artisan app:seed-if-empty && service nginx start && php-fpm

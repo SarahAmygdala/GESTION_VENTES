@@ -19,7 +19,7 @@ services:
           name: mi-varotra-db
           property: connectionString
       - key: APP_KEY
-        sync: false
+        sync: false # à définir dans le tableau de bord Render, ne jamais versionner
       - key: SESSION_DRIVER
         value: database
       - key: NODE_VERSION
